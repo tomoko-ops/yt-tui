@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=yt-tui
+GenericName=YouTube TUI Player
+Comment=60 FPS terminal YouTube & YouTube Music client with libmpv Sextant video, 3D covers and visualizer
+Exec=alacritty -e yt-tui
+Icon=multimedia-audio-player
+Terminal=false
+Categories=AudioVideo;Audio;Video;Player;
+Keywords=youtube;music;video;player;tui;
+StartupNotify=false
